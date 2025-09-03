@@ -1,0 +1,2 @@
+"# notas-sincronizadas" 
+"# MyAppFireStores" 
